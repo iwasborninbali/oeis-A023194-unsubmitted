@@ -3,7 +3,7 @@
 <!-- oeis-status:begin -->
 **OEIS status: not submitted** (lab registry, 29 Nov 2026).
 
-- [A023194](https://oeis.org/A023194), the 'Proof' assumes the Goormaghtigh conjecture (check Grantham 2024): **candidate** (2026-11-13: repository built (core c6)). Certificate: complete.
+- [A023194](https://oeis.org/A023194), the 'Proof' assumes the Goormaghtigh conjecture (check Grantham 2024): **not-for-oeis** (2026-11-29: 29 Nov 2026: closed without an edit. The comment itself names the Goormaghtigh conjecture it rests on; only the word 'Proof' is loose, and changing it would be comment text. Alex's word of 29 Nov 2026 on comment-level edits; the guide agrees for this record). Certificate: complete.
 
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
