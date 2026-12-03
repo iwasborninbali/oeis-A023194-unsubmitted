@@ -1,7 +1,7 @@
 # OEIS A023194: conditional uniqueness argument (not yet submitted)
 
 <!-- oeis-status:begin -->
-**OEIS status: not submitted** (lab registry, 2 Dec 2026).
+**OEIS status: not submitted** (lab registry, 3 Dec 2026).
 
 - [A023194](https://oeis.org/A023194), the 'Proof' assumes the Goormaghtigh conjecture (check Grantham 2024): **not-for-oeis** (2026-11-29: 29 Nov 2026: closed without an edit. The comment itself names the Goormaghtigh conjecture it rests on; only the word 'Proof' is loose, and changing it would be comment text. Alex's word of 29 Nov 2026 on comment-level edits; the guide agrees for this record). Certificate: complete.
 
